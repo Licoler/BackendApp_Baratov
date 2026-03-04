@@ -1,4 +1,4 @@
-# Backend-2 Express Application
+# Backend Express Application
 
 This repository contains a simple backend application built with Express and TypeScript. The API provides user authentication and CRUD operations for posts. It uses PostgreSQL as the database and Prisma as the ORM.
 
